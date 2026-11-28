@@ -24,6 +24,9 @@ dist/
 # config.json
 history_assets/
 
+# Tests
+.pytest_cache/
+
 # IDE
 .vscode/
 .idea/
