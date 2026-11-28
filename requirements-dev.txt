@@ -1,0 +1,2 @@
+# Outils de développement; non requis pour exécuter l'application.
+pytest>=8.0
