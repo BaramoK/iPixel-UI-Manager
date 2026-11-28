@@ -78,6 +78,20 @@ pip install -r requirements.txt
 
 ---
 
+## 🧪 Tests (contributeurs)
+
+Les tests unitaires couvrent la persistance de configuration et l'historique sans toucher aux fichiers de données du projet. Dans l'environnement virtuel, installe les outils de développement puis exécute la suite :
+
+```bash
+python -m pip install -r requirements-dev.txt
+python -m pytest -q
+python -m compileall -q app.py analyze_payload.py config_manager.py history_manager.py led_client.py gui assets tests
+```
+
+La compilation vérifie la syntaxe Python; le test BLE et le build de l'exécutable restent à effectuer sur Windows avec le matériel et les dépendances requis. Voir [`CONTRIBUTING.md`](CONTRIBUTING.md) pour les conventions.
+
+---
+
 ## 🏗️ Build
 
 Pour générer toi-même l'exécutable autonome (`--onefile`) depuis les sources :
