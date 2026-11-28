@@ -11,6 +11,7 @@ Ajouter documentation, tests de caractérisation, règles Cline et gabarits Git 
 - Documentation, règles, gabarits GitHub et README ajoutés.
 - Tests de caractérisation isolés pour la configuration et l'historique.
 - Validation Linux : **9 tests passés** et compilation Python réussie.
+- Branche intégrée en fast-forward dans `main`; branche locale `chore/skills-alignment` supprimée.
 - Aucun code applicatif ni donnée utilisateur modifié.
 
 ## Fichiers concernés
